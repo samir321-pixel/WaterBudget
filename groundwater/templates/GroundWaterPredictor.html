@@ -1,0 +1,36 @@
+{% extends 'Home.html' %}
+{% load crispy_forms_tags %}
+{% block title %}
+	GroundWater
+{% endblock title %}
+{% block content %}
+<style>
+.asteriskField {
+    color : red;
+}
+</style>
+<div class="container">
+	<div class="row" style="margin-top: 20px;">
+		<div class="col-md-4">
+			<form class="form-control form-group"  method="POST">{% csrf_token %}
+				<div class="form-group">
+					{% crispy form %}
+						<button class="btn btn-primary" type="submit" name="predict_button" ><b>Predict</b></button>
+						<button class="btn btn-secondary" type="reset" name="clear_button" style="margin-left: 10px;"><b>Clear</b></button>
+				</div>
+			</form>
+		</div>
+		<div class="col-md-6" style="margin-bottom: 20px;" {{hidden}}>
+			<div class="form-control form-group" >
+				<label>Pre-Monsoon : <b>{{pre_monsoon}}</b></label><br>
+				<label>Monsoon : <b>{{monsoon}}</b></label><br>
+				<label>Post-Monsoon-Rabi : <b>{{post_monsoon_rabi}}</b></label><br>
+				<label>Post-Monsoon-Kharif : <b>{{post_monsoon_kharif}}</b></label><br>
+				<label>Prediction Result  :<b><em style="color:{{color}};">{{result}}</em></b></label><br>
+				<label style="color:red"><b>Description :</b></label>
+				<label style="color:{{color}}"><b>{{message}}</b></label>
+			</div>
+		</div>
+	</div>
+</div>
+{% endblock content %}

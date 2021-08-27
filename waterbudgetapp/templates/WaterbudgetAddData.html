@@ -1,0 +1,75 @@
+{% extends 'Home.html' %}
+{% load static %}
+{% load crispy_forms_tags %}
+{% block title %}
+	Water Budget
+{% endblock title %}
+{% block custom_js %}
+	<script src = {% static 'js/ajaxVillageLoader.js' %}></script>
+	<script src = {% static 'js/TempRainLoader.js' %}></script>
+{% endblock custom_js %}
+{% block content %}
+<style>
+.asteriskField {
+    color : red;
+}
+</style>
+<div class="container" >
+	<div class = "row" style="margin-top: 20px;">
+		<div class="col-md-12 form-control" style="color: red;">
+			<h3>Important Points To Consider While Filling the Form : </h3>
+			<ul>
+				<li>Please fill in each and every field mentioned in the form accurately.</li>
+				<li>The Temperature units is in Degree Celcius (&deg;C). And the temperature is the Mean Average Actual temperature in respective particular month.</li>
+				<li>The Rainfall units is in millimeters (mm). And the rainfall is the Total Actual Rainfall in respective months. </li>
+				<li>The water budget for the year selected will be the current year and the next year. for eg. If you entered data for 2017 year then the water budget will be estimated for 2017-2018 year.</li>
+				<li>All the fields are mandatory and should be properly filled. The data once submitted cannot be reverted back for any further changes.</li>
+				<li>Only Administrator has the right to change the submitted data. If any error or problem occurs please contact Administrator.</li>				
+			</ul>
+		</div>
+	</div>
+</div>
+<div class="container">
+	<div class = "row" style="margin-top: 20px;">
+	<div class = "col-md-12 form-control">
+		<form id="tempRainForm"  class="form-group" method="post">{% csrf_token %}
+			<div class="form-group">
+				<label><b>Select Taluka</b><span class="asteriskField">*</span></label>
+				<select id="talukaSelect" name="talukaSelectField" class="form-control" required>
+				<option selected disabled>Select Taluka</option>
+					{% for taluka in talukaList %}
+						<option>{{taluka.taluka_name}}</option>
+					{% endfor %}
+				</select>
+				<div class="alert alert-danger" id="talukaMessage" style="display: none;">
+				</div>
+			</div>
+			<div class="form-group">
+				<label><b>Select Village</b><span class="asteriskField">*</span></label>
+				<select id="villageSelect" name="villageSelectField" class="form-control" required>
+				<option selected disabled>Select Village</option>
+				{% for village in villageList %}
+					<option>{{village.village_name}}</option>
+				{% endfor %}
+				</select>
+				<div class="alert alert-danger" id="villageMessage" style="display: none;">
+				</div>
+			</div>
+			<div class ="form-group">
+				<label><b>Select Year</b><span class="asteriskField">*</span></label>
+				<select id = "yearSelect" name="yearSelectField" class="form-control" required onchange="villageLoader()">
+				<option selected disabled>Select Year</option>
+					{% for year in yearList %}
+						<option>{{year}}</option>
+					{% endfor %}
+				</select>
+				<div class="alert alert-danger" id="yearMessage" style="display: none;">
+				</div>
+			</div>
+			<div id="RainfallTemperatureDataForm">
+			</div>
+		</form>
+	</div>
+	</div>
+</div>
+{% endblock content %}

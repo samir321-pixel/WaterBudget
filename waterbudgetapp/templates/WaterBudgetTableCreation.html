@@ -1,0 +1,176 @@
+{% if valid %}
+<div class="container">
+	<h2 style="text-align: center; color:blue;">{{villageName}} WATER BUDGET {{nextYear}}</h2>
+	<h3 style="text-align: center;">DISTRICT : PUNE</h3>
+	<h3 style="text-align: center;">TALUKA    : {{talukaName}}</h3>
+</div>
+<div class="container">
+	<table class="table table-bordered  table-responsive table-body">
+	    <tr>
+	    	<th>MONTHS</th>
+	    		{% for month in month_list %}
+	     		<td><b>{{month}}</b></td>
+	    		{% endfor %}
+	     </tr>
+	    <tr>
+	    	<th>MEAN TEMPERATURE (Celsius) </th>
+	    	{% for temperature in temp_list %}
+	     		<td>{{temperature}}</td>
+	    	{% endfor %}
+	     </tr>
+	     <tr>
+	    	<th>PRECIPITATION (mm)</th>
+	    	{% for precipitation in prec_list %}
+	     		<td>{{precipitation}}</td>
+	    	{% endfor %}
+	     </tr>
+	     <tr>
+	    	<th>EVAPOTRANSPIRATION (mm/month)</th>
+	    	{% for evapo in evapo_list %}
+	     		<td>{{evapo}}</td>
+	    	{% endfor %}
+	     </tr>
+	     <tr>
+	    	<th>(P - Ep)</th>
+	    	{% for act_prec in actual_prec_list %}
+	     		<td>{{act_prec}}</td>
+	    	{% endfor %}
+	     </tr>
+	     <tr>
+	    	<th>DELTA STORAGE</th>
+	    	{% for delta_stg in delta_storage_list %}
+	     		<td>{{delta_stg}}</td>
+	    	{% endfor %}
+	     </tr>
+	     <tr>
+	    	<th>STORAGE</th>
+	    	{% for stg in storage_list %}
+	     		<td>{{stg}}</td>
+	    	{% endfor %}
+	     </tr>
+	     <tr>
+	    	<th>ACTUAL EVAPOTRANSPIRATION (Ea)</th>
+	    	{% for act_evapo in actual_evapo_list %}
+	     		<td>{{act_evapo}}</td>
+	    	{% endfor %}
+	     </tr>
+	     <tr>
+	    	<th>DEFICIENCY (D)</th>
+	    	{% for deficiency in deficiency_list %}
+	     		<td>{{deficiency}}</td>
+	    	{% endfor %}
+	     </tr>
+	     <tr>
+	    	<th>SURPLUS (S)</th>
+	    	{% for surplus in surplus_list %}
+	     		<td>{{surplus}}</td>
+	    	{% endfor %}
+	     </tr>
+	     <tr>
+	    	<th>RESULTS</th>
+	    	{% for result in result_list %}
+	    	{% if result == "Sufficient" %}
+	     		<td style="color: green;"><strong>{{result}}</strong></td>
+	     	{% endif %}
+	     	{% if result == "InSufficient" %}
+	     		<td style="color: red;"><strong>{{result}}</strong></td>
+	     	{% endif %}
+	     	{% if result == "extra" %}
+	     		<td style="color: blue;"><strong>{{result}}</strong></td>
+	     	{% endif %}
+	     	{% endfor %}
+	     </tr>
+	</table>
+</div>
+<div class="container form-control" id="allChartsContainer" style="margin-top: 10px; margin-bottom: 10px; display: none">
+	<div class = "row">
+		<div class="col-md-12">
+			<canvas id="tempChart"  style="border:1px solid #000000; margin-bottom: 10px; margin-top: 10px;">
+			</canvas>
+		</div>
+		<div class="col-md-12">
+			<canvas id="deficiencyChart"  style="border:1px solid #000000; margin-bottom: 10px; margin-top: 10px;">
+			</canvas>
+		</div>
+		<div class="col-md-12">
+			<canvas id="surplusChart"  style="border:1px solid #000000; margin-bottom: 10px; margin-top: 10px;">
+			</canvas>
+		</div>
+		<div class="col-md-12">
+			<canvas id="surplusDeficiencyChart"  style="border:1px solid #000000; margin-bottom: 10px; margin-top: 10px;">
+			</canvas>
+		</div>
+	</div>
+</div>
+<div class="container form-control" id="overallChartsContainer" style="margin-top: 10px; margin-bottom: 10px; display: none">
+	<div class = "row">
+		<div class="col-md-6">
+			<div id = "overallbudget_inner"></div>
+		</div>
+		<div class="col-md-6">
+			<canvas id="overallBudgetpiechart"  style="border:1px solid #000000; margin-bottom: 10px; margin-top: 10px;">
+			</canvas>
+		</div>
+	</div>
+</div>
+<div id = "crop_gui" style="display: none" class="container form-control">
+<div class = "row" style="margin-top: 20px;">
+		<div class="col-md-2"></div>
+		<div class="col-md-8  form-control" style="color: red;">
+			<h3>Important Points To Consider While Filling the Form : </h3>
+			<ul>
+				<li>Please fill in each and every field mentioned in the form accurately.</li>
+				<li>The units is in meters (m).</li>
+				<li>All the fields are mandatory and should be properly filled. The data once submitted cannot be reverted back for any further changes.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="row">
+		<div class ="col-md-4"></div>
+		<div class="col-md-4 form-control" style="margin: 20px;">
+		<form id="GroundWaterForm"  class="form-group" method="post">{% csrf_token %}
+		<div class="form-group">
+			<label><b>Pre-Monsoon (in meters)</b><span class="asteriskField">*</span></label>
+			<input id="pre-monsoon" name="pre_monsoon" class="numberinput form-control" type="number" autofocus="autofocus" required="required" placeholder="0.0"/>
+		</div>
+		<div class="form-group">
+			<label><b>Monsoon (in meters)</b><span class="asteriskField">*</span></label>
+			<input id="monsoon" name="monsoon" class="numberinput form-control" type="number" autofocus="autofocus" required="required" placeholder="0.0"/>
+		</div>
+		<div class="form-group">
+			<label><b>Post-Monsoon-Rabi (in meters)</b><span class="asteriskField">*</span></label>
+			<input id="post-monsoon-rabi" name="post_monsoon_rabi" class="numberinput form-control" type="number" autofocus="autofocus" required="required" placeholder="0.0"/>
+		</div>
+		<div class="form-group">
+			<label><b>Post-Monsoon-Kharif (in meters)</b><span class="asteriskField">*</span></label>
+			<input id="post-monsoon-kharif" name="post_monsoon_kharif" class="numberinput form-control" type="number" autofocus="autofocus" required="required" placeholder="0.0"/>
+		</div>
+			<div class="form-group">
+				<button class="btn btn-primary" type="button" name="predict_button" style="margin: 10px;" onclick="cropRecommend({{prec_list}})" ><b>Crop Recommend</b></button>
+				<button class="btn btn-secondary" type="reset" name="clear_button" style="margin: 10px;"><b>Clear</b></button>
+			</div>
+		</form>
+		</div>
+		<div class="row">
+			<div style="display: none;" id="crop_recommend_title" class="col-md-12">
+				<h2 style="color: red; margin: 20px;">Recommended Crops Are : </h2>
+				<ul id="CropRecommended">
+				<!-- list displayed here -->
+				</ul>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="container form-control">
+	<div class ="row">
+		<button class="btn btn-success" style="margin : 20px;display: block;" id="visualizeDataButton" onclick="allCharts({{month_list}},{{temp_list}},{{deficiency_list}},{{surplus_list}})">Visualize Data</button>
+		<button class="btn btn-success"  style="margin : 20px;" id="overallBudgetButton" onclick="overallBudget({{prec_list}},{{evapo_list}},{{deficiency_list}},{{surplus_list}})">Overall Budget</button>
+		<button class="btn btn-success"  style="margin : 20px;" id="recommendedCrops" onclick="cropRecommendGUI()">Recommended Crops</button>
+	</div>
+</div>
+
+{% else %}
+<div class="container alert alert-warning">
+	Data not found. Please enter the complete data of respective values like taluka Name , Village Name and Year and then try again!! 
+</div>
+{% endif %}

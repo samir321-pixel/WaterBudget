@@ -1,0 +1,66 @@
+{% extends 'Home.html' %}
+{% load static %}
+{% block title %}
+Water Budget
+{% endblock title %}
+{% block custom_js %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.7.2/Chart.min.js"></script>
+<script src = {% static 'js/ajaxVillageLoader.js' %}></script>
+<script src = {% static 'js/TempRainLoader.js' %}></script>
+<script src = {% static 'js/Estimate.js' %}></script>
+<script type="text/javascript" src = {% static 'js/charts/BudgetCharts.js' %}></script>
+<script type="text/javascript" src = {% static 'js/croprecommendor/recommend.js' %}></script>
+{% endblock custom_js %}
+{% block content %}
+<style>
+.asteriskField {
+    color : red;
+}
+</style>
+<div class="container">
+	<div class = "row" style="margin-top: 20px;">
+		<div class = "col-md-12 form-control">
+			<form id="tempRainForm"  class="form-group" method="post">{% csrf_token %}
+				<div class="form-group">
+					<label><b>Select Taluka</b><span class="asteriskField">*</span></label>
+					<select id="talukaSelect" name="talukaSelectField" class="form-control" required>
+						<option selected disabled>Select Taluka</option>
+						{% for taluka in talukaList %}
+						<option>{{taluka.taluka_name}}</option>
+						{% endfor %}
+					</select>
+					<div class="alert alert-danger" id="talukaMessage" style="display: none;">
+					</div>
+				</div>
+			<div class="form-group">
+				<label><b>Select Village</b><span class="asteriskField">*</span></label>
+				<select id="villageSelect" name="villageSelectField" class="form-control" required>
+					<option selected disabled>Select Village</option>
+					{% for village in villageList %}
+					<option>{{village.village_name}}</option>
+					{% endfor %}
+				</select>
+				<div class="alert alert-danger" id="villageMessage" style="display: none;">
+				</div>
+			</div>
+			<div class ="form-group">
+				<label><b>Select Year</b><span class="asteriskField">*</span></label>
+				<select id = "yearSelect" name="yearSelectField" class="form-control" required>
+				<option selected disabled>Select Year</option>
+					{% for year in yearList %}
+						<option>{{year}}</option>
+					{% endfor %}
+				</select>
+				<div class="alert alert-danger" id="yearMessage" style="display: none;">
+				</div>
+			</div>
+				<button class="btn btn-warning" id="estimateBudget"  style="margin-left: 10px; margin-right: 10px;" type="button" onclick="EstimateValidator()"><b>Estimate Budget</b></button>
+				<button class="btn btn-danger"  style="margin-left: 10px;margin-right: 10px;" type="reset" name="clearButton" ><b>Clear</b></button>
+			</form>
+		</div>
+	</div>
+</div>
+<div id = "waterBudgetTableCreation" class="container form-control" style="margin-top: 20px; display: none;">
+
+</div>
+{% endblock content %}

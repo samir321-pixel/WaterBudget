@@ -1,0 +1,1855 @@
+﻿"id","village_name","population","taluka_name_id"
+1,Keshavnagar Mundwa,29965,PuneCity
+2,Agalambe,1610,Haveli
+3,Ahire,322,Haveli
+4,Alandi Mhatobachi,3954,Haveli
+5,Ambee,1704,Haveli
+6,Ambegaon Bk,21387,Haveli
+7,Ambegaon Kh,10959,Haveli
+8,Arvi,1292,Haveli
+9,Ashtapur,3225,Haveli
+10,Autadwadi Handewadi,2556,Haveli
+11,Awasare Nagar,551,Haveli
+12,Awhalwadi,5671,Haveli
+13,Bahuli,716,Haveli
+14,Bakori,1555,Haveli
+15,Bhagatwadi,694,Haveli
+16,Bhawadi,2584,Haveli
+17,Bhawarapur,823,Haveli
+18,Bhilarewadi,2694,Haveli
+19,Biwari,962,Haveli
+20,Burkegaon,2013,Haveli
+21,Dhayari,21861,Haveli
+22,Donaje,3565,Haveli
+23,Dongargaon,2479,Haveli
+24,Fulgaon,2404,Haveli
+25,Fursungi,66062,Haveli
+26,Gaud Dara,1098,Haveli
+27,Gawdewadi,455,Haveli
+28,Ghera Sinhagad,655,Haveli
+29,Gogalwadi,1363,Haveli
+30,Gorhe Bk.,3178,Haveli
+31,Gorhe Kh.,2126,Haveli
+32,Gujar Nimbalkarwadi,1384,Haveli
+33,Hadapsar,14833,Haveli
+34,Hingangaon,1709,Haveli
+35,Holkarwadi,2913,Haveli
+36,Jambhali,688,Haveli
+37,Jambhulwadi,972,Haveli
+38,Kadamwak Wasti,19239,Haveli
+39,Kalyan,1521,Haveli
+40,Kesnand,4718,Haveli
+41,Khadakwadi,733,Haveli
+42,Khadakwasala,9469,Haveli
+43,Khadewadi,219,Haveli
+44,Khamgaon Mawal,743,Haveli
+45,Khamgaon Tek,1045,Haveli
+46,Khanapur,3191,Haveli
+47,Khed,3665,Haveli
+48,Kirkitwadi,8941,Haveli
+49,Kolewadi,456,Haveli
+50,Kolwadi,4967,Haveli
+51,Kondave - Dhavde,17153,Haveli
+52,Kondhanpur,1451,Haveli
+53,Kopare,3301,Haveli
+54,Koregaon Mul,4818,Haveli
+55,Kudaje,1492,Haveli
+56,Kunjirwadi,8421,Haveli
+57,Lahagaon,32857,Haveli
+58,Loni-kalbhor,22518,Haveli
+59,Loni-kand,7944,Haveli
+60,Malinagar,3177,Haveli
+61,Malkhed,770,Haveli
+62,Mandvi Bk.,718,Haveli
+63,Mandvi Kh.,638,Haveli
+64,Manekhadi,1080,Haveli
+65,Mangadewadi,3970,Haveli
+66,Manjari Bk,36816,Haveli
+67,Manjari Kh.,4559,Haveli
+68,Mogarwadi,708,Haveli
+69,Mokarwadi,200,Haveli
+70,Mordari,222,Haveli
+71,Mordhari,313,Haveli
+72,Murkutenagar,608,Haveli
+73,Nahre,16174,Haveli
+74,Naigaon,2589,Haveli
+75,Nanded,11371,Haveli
+76,Nandoshi,757,Haveli
+77,Nhavi Sandas,1581,Haveli
+78,Nirgudi,794,Haveli
+79,Perane,8993,Haveli
+80,Peth,2076,Haveli
+81,Pimpri Sandas,3392,Haveli
+82,Pisoli,5417,Haveli
+83,Prayagdhum,1899,Haveli
+84,Rahatwade,1818,Haveli
+85,Ramnagar,2349,Haveli
+86,Ramoshiwadi,787,Haveli
+87,Sambarewadi,480,Haveli
+88,Sanas Nagar,616,Haveli
+89,Sangarun,1245,Haveli
+90,Sangavi Sandas,1245,Haveli
+91,Sashte,799,Haveli
+92,Shewalwadi,4059,Haveli
+93,Shindewadi,1324,Haveli
+94,Shindwane,4685,Haveli
+95,Shiraswadi,551,Haveli
+96,Shivane,7497,Haveli
+97,Shivne,16689,Haveli
+98,Shiwapur,2588,Haveli
+99,Sonapur,818,Haveli
+100,Sortapwadi,6366,Haveli
+101,Taleranwadi,1709,Haveli
+102,Tanaji Nagar,644,Haveli
+103,Tarade,2138,Haveli
+104,Theur,9674,Haveli
+105,Thoptewadi,500,Haveli
+106,Tilekarwadi,1747,Haveli
+107,Tulapur,2686,Haveli
+108,Undari,7970,Haveli
+109,Uruli Kanchan,30305,Haveli
+110,Uruli-dewachi,9403,Haveli
+111,Vitthal Nagar,8165,Haveli
+112,Wadachiwadi,929,Haveli
+113,Wade Bolhai,4462,Haveli
+114,Wadgaon-shinde,3069,Haveli
+115,Wadhu Kh.,2284,Haveli
+116,Wadki,8385,Haveli
+117,Walati,1592,Haveli
+118,Wanjalewadi,169,Haveli
+119,Wardade,1183,Haveli
+120,Adgaon,1303,Khed
+121,Adhe,315,Khed
+122,Ahire,852,Khed
+123,Akharwadi,1007,Khed
+124,Akhatuli,133,Khed
+125,Alandi Rural,3763,Khed
+126,Ambethan,4444,Khed
+127,Ambhu,368,Khed
+128,Amboli,1187,Khed
+129,Anavale,346,Khed
+130,Arudewadi,992,Khed
+131,Askhed Bk.,981,Khed
+132,Askhed Kh.,924,Khed
+133,Avadar,1456,Khed
+134,Avandhe,678,Khed
+135,Awhat,1631,Khed
+136,Bahirwadi,1096,Khed
+137,Bahul,3461,Khed
+138,Bhalavadi,410,Khed
+139,Bhamboli,913,Khed
+140,Bhivegaon,237,Khed
+141,Bhomale,664,Khed
+142,Bhorgiri,851,Khed
+143,Bhose,4263,Khed
+144,Biradvadi,1728,Khed
+145,Bursewadi,1268,Khed
+146,Butewadi,1145,Khed
+147,Chandoli,3363,Khed
+148,Chandus,1534,Khed
+149,Charholi Kh.,3734,Khed
+150,Chas,2363,Khed
+151,Chaudharwadi,476,Khed
+152,Chichbaiwadi,755,Khed
+153,Chikhalgaon,1363,Khed
+154,Chimbali,5714,Khed
+155,Chinchoshi,2099,Khed
+156,Darakwadi,519,Khed
+157,Davadi,5618,Khed
+158,Dehane,1136,Khed
+159,Deshamukhwadi,626,Khed
+160,Devoshi,552,Khed
+161,Dhamane,975,Khed
+162,Dhamangaon Bk.,307,Khed
+163,Dhamangaon Kh.,793,Khed
+164,Dhanore,2567,Khed
+165,Dhorewadi,797,Khed
+166,Dhuoli,289,Khed
+167,Donde,3583,Khed
+168,Ekalahare,711,Khed
+169,Gadad,711,Khed
+170,Gadakwadi,836,Khed
+171,Gargotwadi,1012,Khed
+172,Ghotavadi,1331,Khed
+173,Golegaon,1751,Khed
+174,Gonavadi,463,Khed
+175,Goregaon,653,Khed
+176,Gosasi,1539,Khed
+177,Gulani,2087,Khed
+178,Gundalwadi,1362,Khed
+179,Hedruj,1282,Khed
+180,Holewadi,2576,Khed
+181,Jaidwadi,1129,Khed
+182,Jaulke Bk.,1617,Khed
+183,Jaulke Kh.,1454,Khed
+184,Kadachiwadi,2946,Khed
+185,Kadadhe,1839,Khed
+186,Kadus,11360,Khed
+187,Kahu,289,Khed
+188,Kalechiwadi,1444,Khed
+189,Kalmodi,511,Khed
+190,Kalus,6538,Khed
+191,Kaman,1959,Khed
+192,Kanhersar,3558,Khed
+193,Kanhewadi Bk.,1530,Khed
+194,Kanhewadi Kh.,48,Khed
+195,Kanhewadi Tarf Chakan,973,Khed
+196,Karanja Vihire,1871,Khed
+197,Karkudi,364,Khed
+198,Kasari,576,Khed
+199,Kelgaon,3491,Khed
+200,Khalchi Bhamburwadi,1445,Khed
+201,Khalumbre,2908,Khed
+202,Kharawali,110,Khed
+203,Kharoshi,932,Khed
+204,Kharpud,605,Khed
+205,Kharpudi Bk.,2843,Khed
+206,Kharpudi Kh.,1000,Khed
+207,Kiwale,1852,Khed
+208,Kohinde Bk.,1874,Khed
+209,Kohinde Kh.,283,Khed
+210,Kohinkarwadi,574,Khed
+211,Koregaon Bk.,1302,Khed
+212,Koregaon Kh.,1699,Khed
+213,Koyali,762,Khed
+214,Koyali Tarf Chakan,4526,Khed
+215,Koyali Tarf Wada,329,Khed
+216,Koye,1970,Khed
+217,Kude Bk.,1355,Khed
+218,Kude Kh.,366,Khed
+219,Kurkundi,2216,Khed
+220,Kuruli,8199,Khed
+221,Mahalunge,9687,Khed
+222,Majgaon,271,Khed
+223,Mandoshi,743,Khed
+224,Manjarewadi,1714,Khed
+225,Markal,6378,Khed
+226,Mirjewadi,1039,Khed
+227,Mohakal,886,Khed
+228,Moi,2740,Khed
+229,Moroshi,469,Khed
+230,Naiphad,2078,Khed
+231,Nighoje,5326,Khed
+232,Nimgaon,3273,Khed
+233,Pabhe,206,Khed
+234,Pacharnewadi,777,Khed
+235,Padali,585,Khed
+236,Pait,4555,Khed
+237,Palu,1304,Khed
+238,Pangari,635,Khed
+239,Papalwadi,828,Khed
+240,Parale,398,Khed
+241,Parsul,538,Khed
+242,Pimpalgaon Tarf Chakan,1002,Khed
+243,Pimpalgaon Tarf Khed,6808,Khed
+244,Pimpri Bk.,3057,Khed
+245,Pimpri Kh.,452,Khed
+246,Pur,1247,Khed
+247,Rakshewadi,5113,Khed
+248,Rase,3129,Khed
+249,Raundhalwadi,1011,Khed
+250,Retavadi,4170,Khed
+251,Rohakal,1318,Khed
+252,Sabalewadi,976,Khed
+253,Saburdi,1403,Khed
+254,Sakurdi,1672,Khed
+255,Sandbhorwadi,1587,Khed
+256,Sangurdi,1189,Khed
+257,Santosh Nagar,1578,Khed
+258,Satkarsthal,3450,Khed
+259,Savardari,1228,Khed
+260,Sayagaon,1629,Khed
+261,Shelgaon,1061,Khed
+262,Shelu,1569,Khed
+263,Shendurli,492,Khed
+264,Shinde,1749,Khed
+265,Shirgaon,313,Khed
+266,Shiroli,5255,Khed
+267,Shive,1370,Khed
+268,Siddhegavhan,851,Khed
+269,Solu,2883,Khed
+270,Supe,739,Khed
+271,Surkundi,524,Khed
+272,Takalkarwadi,1478,Khed
+273,Talavade,651,Khed
+274,Tekavadi,394,Khed
+275,Tiphanwadi,315,Khed
+276,Tokavade,871,Khed
+277,Torne Bk,760,Khed
+278,Torne Kh,414,Khed
+279,Vadgaon Ghenand,2918,Khed
+280,Vadgaon Tarf Khed,2331,Khed
+281,Valad,1407,Khed
+282,Vanjul Vihire,15,Khed
+283,Varale,762,Khed
+284,Varchi Bhamburwadi,1915,Khed
+285,Varude,1937,Khed
+286,Velhavale,369,Khed
+287,Vetale,2313,Khed
+288,Virham,1053,Khed
+289,Wada,5523,Khed
+290,Wafegaon,3004,Khed
+291,Waghu,496,Khed
+292,Wahagaon,670,Khed
+293,Wajavane,542,Khed
+294,Wakalwadi,1387,Khed
+295,Waki BK,2828,Khed
+296,Waki Kh.,2509,Khed
+297,Waki Tarf Wada,307,Khed
+298,Wandre,614,Khed
+299,Wanjale,234,Khed
+300,Washere,2172,Khed
+301,Wasuli,846,Khed
+302,Yelwadi,3044,Khed
+303,Yeniye Bk.,494,Khed
+304,Yeniye Kh.,414,Khed
+305,Ambi Bk,1184,Baramati
+306,Ambi Kh,1091,Baramati
+307,Anjangaon,1755,Baramati
+308,Baburdi,1889,Baramati
+309,Bajrangwadi,879,Baramati
+310,Baramati Rural,19387,Baramati
+311,Barhanpur,1722,Baramati
+312,Bhilarwadi,1180,Baramati
+313,Bhondvewadi,1757,Baramati
+314,Chandgude Wadi,981,Baramati
+315,Chaudhar Wadi,922,Baramati
+316,Chopadaj,2491,Baramati
+317,Dandwadi,1958,Baramati
+318,Deulgaon Rasal,2711,Baramati
+319,Deulwadi,829,Baramati
+320,Dhakale,1554,Baramati
+321,Dhekalwadi,3826,Baramati
+322,Dhumalwadi,2659,Baramati
+323,Dorlewadi,6666,Baramati
+324,Gadadarwadi,1384,Baramati
+325,Gadikhelwadi,1159,Baramati
+326,Ghadagewadi,1539,Baramati
+327,Gojubavi,2108,Baramati
+328,Gunwadi,8420,Baramati
+329,Hol,3302,Baramati
+330,Jainakwadi,1279,Baramati
+331,Jalakewadi Mudhale,675,Baramati
+332,Jalgaon Kade Pathar,1264,Baramati
+333,Jalgaon Supe,2859,Baramati
+334,Jaradwadi,1666,Baramati
+335,Jogwadi,1464,Baramati
+336,Kalkhairewadi,1738,Baramati
+337,Kamagalwadi,1184,Baramati
+338,Kambleshwar,3736,Baramati
+339,Kanadwadi,706,Baramati
+340,Kanheri,1578,Baramati
+341,Karanje,1416,Baramati
+342,Karanjepul,3273,Baramati
+343,Karhati,3333,Baramati
+344,Karhavagaj,3368,Baramati
+345,Karkhel,2590,Baramati
+346,Katewadi,6981,Baramati
+347,Katphal,2540,Baramati
+348,Khadukhairewadi,712,Baramati
+349,Khandaj,5793,Baramati
+350,Khandobachiwadi,1429,Baramati
+351,Kharade Wadi,1104,Baramati
+352,Kololi,1083,Baramati
+353,Korhale Bk,5625,Baramati
+354,Korhale Kh,3086,Baramati
+355,Kurnewadi,1445,Baramati
+356,Kutwalwadi,2000,Baramati
+357,Late,1050,Baramati
+358,Loni Bhapkar,3964,Baramati
+359,Magarwadi,1149,Baramati
+360,Malad,5628,Baramati
+361,Malegaon Bk,18470,Baramati
+362,Malegaon Kh.,2432,Baramati
+363,Malshikare Wadi,797,Baramati
+364,Malwadi,1193,Baramati
+365,Malwadi,1231,Baramati
+366,Manappawasti,3716,Baramati
+367,Masalwadi,1296,Baramati
+368,Medad,3773,Baramati
+369,Mekhali,3765,Baramati
+370,Modhave,2231,Baramati
+371,Moralwadi,1065,Baramati
+372,Morgaon,5321,Baramati
+373,Mudhale,4383,Baramati
+374,Murti,3355,Baramati
+375,Murum,5744,Baramati
+376,Naroli,1288,Baramati
+377,Nepat Valan,303,Baramati
+378,Nimbodi,2437,Baramati
+379,Nimbut,6052,Baramati
+380,Nirvagaj,7241,Baramati
+381,Palshiwadi,2038,Baramati
+382,Pandare,7440,Baramati
+383,Pandharwadi,541,Baramati
+384,Pansarewadi,1708,Baramati
+385,Parwadi,5477,Baramati
+386,Pawaimal,1912,Baramati
+387,Pawnewadi,2951,Baramati
+388,Pimpalewasti,1137,Baramati
+389,Pimpali,4603,Baramati
+390,Rui,6975,Baramati
+391,Sabalewadi,1663,Baramati
+392,Sadobachiwadi,2208,Baramati
+393,Sangavi,7331,Baramati
+394,Sastewadi,2468,Baramati
+395,Sawal,2020,Baramati
+396,Sawantwadi,647,Baramati
+397,Sayambachiwadi,1311,Baramati
+398,Sherechiwadi,1091,Baramati
+399,Shirawali,3827,Baramati
+400,Shirsuphal,5512,Baramati
+401,Sirshane,533,Baramati
+402,Songaon,4515,Baramati
+403,Sonkaswadi,2233,Baramati
+404,Sonvadisupe,1624,Baramati
+405,Soratewadi,1662,Baramati
+406,Supe,5008,Baramati
+407,Tandulwadi,9159,Baramati
+408,Tardoli,2469,Baramati
+409,Thopatewadi,1969,Baramati
+410,Umbarwadi,736,Baramati
+411,Undavadi Kade Pathar,2298,Baramati
+412,Undavadisupe,1536,Baramati
+413,Vadgaon Nimbalkar,7646,Baramati
+414,Vadhane,1893,Baramati
+415,Vanjarwadi,2451,Baramati
+416,Waghalwadi,5391,Baramati
+417,Waki,1761,Baramati
+418,Wanewadi,5932,Baramati
+419,Yelewasti,2814,Baramati
+420,Zaragadwadi,6185,Baramati
+421,Agar,1705,Junnar
+422,Ahinavewadi,1500,Junnar
+423,Ajanawale,1694,Junnar
+424,Alame,2269,Junnar
+425,Aldare,1416,Junnar
+426,Ale,12983,Junnar
+427,Alefata,3248,Junnar
+428,Alu,265,Junnar
+429,Ambe,624,Junnar
+430,Ambe Gavhan,1636,Junnar
+431,Amboli,1096,Junnar
+432,Amrapur,716,Junnar
+433,Anandwadi,501,Junnar
+434,Ane,3794,Junnar
+435,Aptale,1144,Junnar
+436,Arvi,2346,Junnar
+437,Aurangpur,1317,Junnar
+438,Badshaha Talao,1132,Junnar
+439,Bagadwadi,699,Junnar
+440,Ballalwadi,2370,Junnar
+441,Bangarwadi,1410,Junnar
+442,Barav,4250,Junnar
+443,Basti,1112,Junnar
+444,Belhe,8005,Junnar
+445,Belsar,777,Junnar
+446,Bhatkalwadi,2549,Junnar
+447,Bhivade Bk.,626,Junnar
+448,Bhivade Kh.,563,Junnar
+449,Bhoirwadi,830,Junnar
+450,Bhorwadi,688,Junnar
+451,Bhorwadi,1921,Junnar
+452,Bori Bk.,5450,Junnar
+453,Bori Kh.,2652,Junnar
+454,Botarde,1436,Junnar
+455,Buchakewadi,1564,Junnar
+456,Chalakwadi,3627,Junnar
+457,Chawand,1208,Junnar
+458,Chilhewadi,388,Junnar
+459,Chincholi,1952,Junnar
+460,Datkhilwadi,1199,Junnar
+461,Devale,1535,Junnar
+462,Dhalewadi Tarf Haveli,5175,Junnar
+463,Dhalewadi Tarf Minher,558,Junnar
+464,Dhamankhel,1077,Junnar
+465,Dhangarwadi,2306,Junnar
+466,Dholwad,2412,Junnar
+467,Dingore,5807,Junnar
+468,Dumbarwadi,1430,Junnar
+469,Gaymukhwadi,950,Junnar
+470,Ghangaldare,923,Junnar
+471,Ghatghar,715,Junnar
+472,Godre,2005,Junnar
+473,Golegaon,3190,Junnar
+474,Gulunchwadi,2626,Junnar
+475,Gunjalwadi,2906,Junnar
+476,Gunjalwadi,1794,Junnar
+477,Hadsar,1538,Junnar
+478,Hapus Baug,406,Junnar
+479,Hatvij,542,Junnar
+480,Hirdi,235,Junnar
+481,Hivare Bk,2252,Junnar
+482,Hivare Kh,2216,Junnar
+483,Hivare Tarf Minher,477,Junnar
+484,Hivare Tarf Narayangaon,4350,Junnar
+485,Ingaloon,1219,Junnar
+486,Jadhav Wadi,1358,Junnar
+487,Jalwandi,408,Junnar
+488,Jambhulpad,884,Junnar
+489,Jambhulshi,443,Junnar
+490,Kale,1238,Junnar
+491,Kalwadi,1683,Junnar
+492,Kandali,2814,Junnar
+493,Karanjale,925,Junnar
+494,Katede,902,Junnar
+495,Keli,524,Junnar
+496,Kewadi,741,Junnar
+497,Khadkumbe,572,Junnar
+498,Khaire,388,Junnar
+499,Khamgaon,2595,Junnar
+500,Khamgaon,1545,Junnar
+501,Khamundi,1893,Junnar
+502,Khanapur,1220,Junnar
+503,Khatkale,741,Junnar
+504,Khilarwadi,479,Junnar
+505,Khireshwar,972,Junnar
+506,Khodad,4188,Junnar
+507,Khubi,630,Junnar
+508,Kolhewadi,771,Junnar
+509,Kolwadi,849,Junnar
+510,Kolwadi,1665,Junnar
+511,Kombadwadi,389,Junnar
+512,Kopare,897,Junnar
+513,Kumshet,1254,Junnar
+514,Kuran,1097,Junnar
+515,Kusur,2904,Junnar
+516,Madh,1818,Junnar
+517,Malwadi,1144,Junnar
+518,Mandarne,969,Junnar
+519,Mandave,1286,Junnar
+520,Mangrul,2445,Junnar
+521,Manikdoh,784,Junnar
+522,Manjarwadi,3010,Junnar
+523,Mankeshwar,681,Junnar
+524,Muthalne,823,Junnar
+525,Nagadwadi,3003,Junnar
+526,Nalawane,1755,Junnar
+527,Narayangaon,20456,Junnar
+528,Navalewadi,1126,Junnar
+529,Netwad,669,Junnar
+530,Nimdari,2005,Junnar
+531,Nimgaon Sawa,5106,Junnar
+532,Nimgaon Tarf Mahalunge,858,Junnar
+533,Nimgiri,1806,Junnar
+534,Nirgude,2453,Junnar
+535,Otur,20308,Junnar
+536,Ozar,1233,Junnar
+537,Pachgharwadi,1156,Junnar
+538,Padali,2001,Junnar
+539,Padirwadi,991,Junnar
+540,Pangari Tarf Madh,400,Junnar
+541,Pangari Tarf Otur,701,Junnar
+542,Pargaon Tarf Ale,3872,Junnar
+543,Pargaon Tarf Madh,743,Junnar
+544,Parunde,2212,Junnar
+545,Pemdara,1714,Junnar
+546,Phagul Gavhan,383,Junnar
+547,Pimpalgaon Joga,2667,Junnar
+548,Pimpalgaon Siddhanath,1639,Junnar
+549,Pimpalgaon T Narayangaon,2405,Junnar
+550,Pimpalwandi,4670,Junnar
+551,Pimparwadi,119,Junnar
+552,Pimpri Kawala,812,Junnar
+553,Pimpri Pendhar,3690,Junnar
+554,Pur,524,Junnar
+555,Rajur,1188,Junnar
+556,Rajuri,9411,Junnar
+557,Ralegan,575,Junnar
+558,Ranmalawadi,1265,Junnar
+559,Rohkadi,1291,Junnar
+560,Sakori T Belhe,3404,Junnar
+561,Sanganore,1427,Junnar
+562,Santwadi,1645,Junnar
+563,Sawargaon,3185,Junnar
+564,Shinde,505,Junnar
+565,Shindewadi,1798,Junnar
+566,Shiroli Bk,3926,Junnar
+567,Shiroli Kh,1614,Junnar
+568,Shiroli T Ale,2244,Junnar
+569,Shiroli Tarf Kukadneher,573,Junnar
+570,Shivali,381,Junnar
+571,Sitewadi,1640,Junnar
+572,Somatwadi,1707,Junnar
+573,Sonawale,1178,Junnar
+574,Sukalwedhe,496,Junnar
+575,Sultanpur,1280,Junnar
+576,Surale,882,Junnar
+577,Taleran,2356,Junnar
+578,Tambe,2240,Junnar
+579,Tambewadi,667,Junnar
+580,Tejewadi,1702,Junnar
+581,Tejur,1244,Junnar
+582,Tikekarwadi,1119,Junnar
+583,Uchhil,1158,Junnar
+584,Udapur,3697,Junnar
+585,Umbraj,5785,Junnar
+586,Unchkhadakwadi,986,Junnar
+587,Undekhadak,776,Junnar
+588,Usran,219,Junnar
+589,Vadaj,2753,Junnar
+590,Vadgaon Kandali,4030,Junnar
+591,Vadgaon Sahani,1840,Junnar
+592,Vaishakh Khede,835,Junnar
+593,Vighnahat,1777,Junnar
+594,Wadgaon Anand,2484,Junnar
+595,Wanewadi,371,Junnar
+596,Warulwadi,12401,Junnar
+597,Watkhale,679,Junnar
+598,Yadavwadi,424,Junnar
+599,Yedgaon,3766,Junnar
+600,Yenere,3081,Junnar
+601,Zap,1270,Junnar
+602,Alegaon Paga,3183,Shirur
+603,Ambale,3627,Shirur
+604,Amdabad,2074,Shirur
+605,Andhalgaon,1848,Shirur
+606,Annapur,3516,Shirur
+607,Apti,1378,Shirur
+608,Arangaon,1010,Shirur
+609,Babhulsar Kh.,1792,Shirur
+610,Bambhulsar Bk.,1805,Shirur
+611,Bhambarde,1644,Shirur
+612,Burunjwadi,1184,Shirur
+613,Chandoh,1741,Shirur
+614,Chavhanwadi,1442,Shirur
+615,Chinchani,2107,Shirur
+616,Chincholi,1698,Shirur
+617,Choudhar Bend,902,Shirur
+618,Dahiwadi,1356,Shirur
+619,Darekarwadi,1216,Shirur
+620,Dhamari,3909,Shirur
+621,Dhanore,1981,Shirur
+622,Dhok Sangavi,2987,Shirur
+623,Dhumalwadi,721,Shirur
+624,Dingrajwadi,1417,Shirur
+625,Dongargan,1079,Shirur
+626,Echakewadi,604,Shirur
+627,Fakate,1426,Shirur
+628,Faradwadi,1216,Shirur
+629,Futanwadi Akharimal,1264,Shirur
+630,Ganegaon Dumala,2512,Shirur
+631,Ganegaon Khalsa,2327,Shirur
+632,Golegaon,2244,Shirur
+633,Gunat,2613,Shirur
+634,Hivare,2126,Shirur
+635,Inamgaon,5311,Shirur
+636,Jambut,3448,Shirur
+637,Jategaon Bk.,2787,Shirur
+638,Jategaon Kh.,1835,Shirur
+639,Kanhur mesai,4028,Shirur
+640,Karade,3638,Shirur
+641,Karandi,5248,Shirur
+642,Karanjawane,1589,Shirur
+643,Kardilwadi,1634,Shirur
+644,Karegaon,5257,Shirur
+645,Kasari,2659,Shirur
+646,Kathapur Kh.,1155,Shirur
+647,Kawathe,7184,Shirur
+648,Kendur,4864,Shirur
+649,Khaire Nagad,1261,Shirur
+650,Khairewadi,965,Shirur
+651,Khandale,1831,Shirur
+652,Kohakdewadi,1837,Shirur
+653,Kolgaon Dolas,967,Shirur
+654,Kondhapuri,3091,Shirur
+655,Kuruli,1388,Shirur
+656,Lakhewadi,1022,Shirur
+657,Mahadeo Wadi,1432,Shirur
+658,Malthan,4714,Shirur
+659,Malwadi,1281,Shirur
+660,Malwadi Agarkarwadi,642,Shirur
+661,Mandavgan Farata,9543,Shirur
+662,Mhase Bk.,1177,Shirur
+663,Midgulwadi,926,Shirur
+664,Motewadi,610,Shirur
+665,Mukhai,2635,Shirur
+666,Munjalwadi,1366,Shirur
+667,Nagargaon,3395,Shirur
+668,Nhavara,7429,Shirur
+669,Nimgaon Bhogi,1645,Shirur
+670,Nimgaon Dude,1791,Shirur
+671,Nimgaon Mhalungi,4784,Shirur
+672,Nimone,4862,Shirur
+673,Nirvi,2488,Shirur
+674,Pabal,3857,Shirur
+675,Parhadwadi,840,Shirur
+676,Parodi,1201,Shirur
+677,Pimpale Jagtap,3378,Shirur
+678,Pimpale Khalsa,2010,Shirur
+679,Pimpalsuti,1948,Shirur
+680,Pimpari Dumala,1010,Shirur
+681,Pimparkhed,4318,Shirur
+682,Rakshewadi,790,Shirur
+683,Ranjangaon Ganpati,13427,Shirur
+684,Ranjangaon Sandas,4096,Shirur
+685,Rautwadi,889,Shirur
+686,Ravadewadi,1090,Shirur
+687,Sadalgaon,2635,Shirur
+688,Saradwadi,1071,Shirur
+689,Saradwadi,2270,Shirur
+690,Savindane,3996,Shirur
+691,Sawlewadi,997,Shirur
+692,Shastabad,403,Shirur
+693,Shikrapur,19374,Shirur
+694,Shindodi,1444,Shirur
+695,Shingadwadi,1093,Shirur
+696,Shirasgaon Kata,3883,Shirur
+697,Shirur,6646,Shirur
+698,Shivtakrar Mahalungi,494,Shirur
+699,Sone Sangavi,2290,Shirur
+700,Sukrewadi,747,Shirur
+701,Takali Bhima,2885,Shirur
+702,Takali Haji,5952,Shirur
+703,Talegaon Dhamdhere,15393,Shirur
+704,Tandali,3411,Shirur
+705,Tardobachiwadi,3010,Shirur
+706,Thapewadi Pimpalwadi,1559,Shirur
+707,Thitewadi,827,Shirur
+708,Uralgaon,3014,Shirur
+709,Vadgaon Rasai,6383,Shirur
+710,Vadner Kh.,2107,Shirur
+711,Varude,1431,Shirur
+712,Vitthalwadi,3256,Shirur
+713,Wadhu Bk.,5700,Shirur
+714,Waghale,2111,Shirur
+715,Wajewadi,1884,Shirur
+716,Zodagewadi,856,Shirur
+717,Agoti No.1,1261,Indapur
+718,Agoti No.2,719,Indapur
+719,Ajoti,864,Indapur
+720,Akole,3273,Indapur
+721,Anthurne,6100,Indapur
+722,Awasari,2011,Indapur
+723,Babhulgaon,2505,Indapur
+724,Balpudi,743,Indapur
+725,Bambadwadi,688,Indapur
+726,Bandewadi,342,Indapur
+727,Bandgarwadi,622,Indapur
+728,Bawada,10734,Indapur
+729,Bedshinge,759,Indapur
+730,Belewadi,5056,Indapur
+731,Bhadalwadi,2628,Indapur
+732,Bhandgaon,2993,Indapur
+733,Bharnewadi,4358,Indapur
+734,Bhat Nimgaon,1547,Indapur
+735,Bhawadi,907,Indapur
+736,Bhawaninagar,4011,Indapur
+737,Bhigvan,7673,Indapur
+738,Bhigvanstaion,2858,Indapur
+739,Bhodani,2488,Indapur
+740,Bijwadi,3369,Indapur
+741,Birgundwadi,792,Indapur
+742,Boratwadi,1715,Indapur
+743,Bori,5861,Indapur
+744,Chakati,1316,Indapur
+745,Chandgaon,797,Indapur
+746,Chavhanwadi,396,Indapur
+747,Chikhali,1426,Indapur
+748,Dalaj No.1,1204,Indapur
+749,Dalaj No.2,1455,Indapur
+750,Dalaj No.3,895,Indapur
+751,Dikasal,1710,Indapur
+752,Gagargaon,709,Indapur
+753,Galand Wadi No.1,1873,Indapur
+754,Galand Wadi No.2,2299,Indapur
+755,Ganeshwadi,1346,Indapur
+756,Ganjewalan,840,Indapur
+757,Gholapwadi,1407,Indapur
+758,Ghorpadwadi,1401,Indapur
+759,Giravi,1766,Indapur
+760,Gokhali,1608,Indapur
+761,Gondi,1116,Indapur
+762,Gosaviwadi,1157,Indapur
+763,Gotandi,4650,Indapur
+764,Hangarwadi,1807,Indapur
+765,Hinganewadi,1218,Indapur
+766,Hingangaon,1846,Indapur
+767,Jachakvasti,1300,Indapur
+768,Jadhavwadi,472,Indapur
+769,Jamb,1459,Indapur
+770,Jankshan,4855,Indapur
+771,Kacharewadi,829,Indapur
+772,Kacharewadi,1141,Indapur
+773,Kadbanwadi,1636,Indapur
+774,Kalamb,16338,Indapur
+775,Kalas,4141,Indapur
+776,Kalashi,1819,Indapur
+777,Kalewadi,1477,Indapur
+778,Kalthan No.1,2135,Indapur
+779,Kalthan No.2,1188,Indapur
+780,Kandalgaon,2069,Indapur
+781,Kardanwadi,917,Indapur
+782,Karewadi,1466,Indapur
+783,Kati,5353,Indapur
+784,Kauthali,2764,Indapur
+785,Kazad,3139,Indapur
+786,Khorochi,3637,Indapur
+787,Kumbhargaon,1330,Indapur
+788,Kurawali,2925,Indapur
+789,Lakadi,2547,Indapur
+790,Lakhewadi,4540,Indapur
+791,Lamjewadi,662,Indapur
+792,Lasurne,8803,Indapur
+793,Loni,2667,Indapur
+794,Lumewadi,3067,Indapur
+795,Madanwadi,5954,Indapur
+796,Malewadi,1818,Indapur
+797,Malwadi,4263,Indapur
+798,Mankarwadi,986,Indapur
+799,Maradwadi,571,Indapur
+800,Mhasobachiwadi,2000,Indapur
+801,Narsingpur,2231,Indapur
+802,Narutwadi,1331,Indapur
+803,Nhavi,3222,Indapur
+804,Nimbodi,1922,Indapur
+805,Nimgaon Ketki,12397,Indapur
+806,Nimsakhar,6000,Indapur
+807,Nirgude,2095,Indapur
+808,Nirnimgaon,2863,Indapur
+809,Nirwangi,3601,Indapur
+810,Ozare,639,Indapur
+811,Padasthal,1405,Indapur
+812,Palasdeo,3621,Indapur
+813,Pandharwadi,1198,Indapur
+814,Paritwadi,1245,Indapur
+815,Pawarwadi,2202,Indapur
+816,Pilewadi,1150,Indapur
+817,Pimpale,1337,Indapur
+818,Pimpri Bk.,2251,Indapur
+819,Pimpri Kh.,1380,Indapur
+820,Pithewadi,1080,Indapur
+821,Pitkeshwar,2065,Indapur
+822,Pondkulwadi,1330,Indapur
+823,Poundhawadi,1792,Indapur
+824,Rajwadi,508,Indapur
+825,Ranmodwadi,3468,Indapur
+826,Reda,2415,Indapur
+827,Redani,3938,Indapur
+828,Rui,3232,Indapur
+829,Sansar,6632,Indapur
+830,Sapkalwadi,1305,Indapur
+831,Sarafwadi,2038,Indapur
+832,Sarati,2160,Indapur
+833,Sardewadi,3187,Indapur
+834,Shaha,2364,Indapur
+835,Shelgaon,8215,Indapur
+836,Shetphal Haveli,3006,Indapur
+837,Shetphalgadhe,4123,Indapur
+838,Shindewadi,1883,Indapur
+839,Shirsadi,1938,Indapur
+840,Sirsatwadi,2100,Indapur
+841,Sugaon,301,Indapur
+842,Surwad,2639,Indapur
+843,Takrarwadi,2166,Indapur
+844,Tannu,2117,Indapur
+845,Tarangwadi,2557,Indapur
+846,Taratgaon,288,Indapur
+847,Tawashi,3046,Indapur
+848,Thoratwadi,812,Indapur
+849,Thoratwadi,473,Indapur
+850,Udhat,2023,Indapur
+851,Vadapuri,4401,Indapur
+852,Vakilwasti,2144,Indapur
+853,Vangali,1251,Indapur
+854,Varkute Bk.,2915,Indapur
+855,Varkute Kh.,4811,Indapur
+856,Vaysewadi,577,Indapur
+857,Vyahali,1698,Indapur
+858,Zagadewadi,1193,Indapur
+859,Alegaon,548,Daund
+860,Amoni Mal,935,Daund
+861,Betwadi,2255,Daund
+862,Bhandgaon,4076,Daund
+863,Bharatgoan,2340,Daund
+864,Boratewadi,993,Daund
+865,Boriaindi,3012,Daund
+866,Boribel,2518,Daund
+867,Boribhadak,3330,Daund
+868,Boripardhi,13415,Daund
+869,Chincholi,3440,Daund
+870,Dahitane,1608,Daund
+871,Dalimb,2724,Daund
+872,Dapodi,4546,Daund
+873,Delvadi,3542,Daund
+874,Deshmukh Mala,1004,Daund
+875,Deulgaon Gada,3051,Daund
+876,Deulgaon Raje,3913,Daund
+877,Devkarwadi,1800,Daund
+878,Dhumalicha Mala,1748,Daund
+879,Ekeriwadi,2080,Daund
+880,Gadewadi,1391,Daund
+881,Galandwadi,2076,Daund
+882,Ganesh Road,2118,Daund
+883,Gar,1339,Daund
+884,Gawadebagade Wasti,890,Daund
+885,Girim,5951,Daund
+886,Gopalwadi,7211,Daund
+887,Handalwadi,1215,Daund
+888,Hatwalan,2054,Daund
+889,Hingani Berdi,1417,Daund
+890,Hinganigada,1889,Daund
+891,Jawje Buwachiwadi,1452,Daund
+892,Jiregaon,2078,Daund
+893,Kadamwasti,2178,Daund
+894,Kadethanwadi,2866,Daund
+895,Kalewadi,2104,Daund
+896,Kamatwadi,1458,Daund
+897,Kangaon,6375,Daund
+898,Kasurdi,2755,Daund
+899,Kauthadi,1310,Daund
+900,Kedgaon,3492,Daund
+901,Kedgaon Station,6354,Daund
+902,Khadaki,6403,Daund
+903,Khamgaon,5813,Daund
+904,Khanote,2830,Daund
+905,Khopodi,910,Daund
+906,Khor,2977,Daund
+907,Khorodi,3547,Daund
+908,Khutbav,4737,Daund
+909,Koregaon Bhiwar,1288,Daund
+910,Kurkumbh,5322,Daund
+911,Kusegaon,2832,Daund
+912,Ladkatwadi,1323,Daund
+913,Lingali,5753,Daund
+914,Lonarwadi,1604,Daund
+915,Maladpatas,3535,Daund
+916,Malthan,4103,Daund
+917,Malwadi,564,Daund
+918,Masanarwadi,2096,Daund
+919,Mergalwadi,1774,Daund
+920,Mirwadi,2179,Daund
+921,Nandadevi,2172,Daund
+922,Nandur,934,Daund
+923,Nangaon,2576,Daund
+924,Nanwij,1770,Daund
+925,Nathachiwadi,3233,Daund
+926,Navingar,1550,Daund
+927,Naygaon,380,Daund
+928,Nimbalkar Vasti,1575,Daund
+929,Padvi,3523,Daund
+930,Pandharewadi,3067,Daund
+931,Panwali,858,Daund
+932,Pargaon,8253,Daund
+933,Patas,17495,Daund
+934,Patethan,1774,Daund
+935,Pedgaon,1236,Daund
+936,Pilanwadi,3691,Daund
+937,Pimpalachiwadi,1057,Daund
+938,Pimpalgaon,5126,Daund
+939,Rahu,10220,Daund
+940,Rajegaon,4198,Daund
+941,Ravangaon,4241,Daund
+942,Roti,1010,Daund
+943,Sahajpurwadi,3232,Daund
+944,Shirapur,2069,Daund
+945,Sonwadi,3969,Daund
+946,Takali,1458,Daund
+947,Tambewadi,1333,Daund
+948,Tamhanwadi,666,Daund
+949,Telewadi,1792,Daund
+950,Undawadi,2181,Daund
+951,Vadgaon Bande,1570,Daund
+952,Valki,2768,Daund
+953,Virobawadi,2186,Daund
+954,Wadgaon Darekar,1596,Daund
+955,Wakhari,2602,Daund
+956,Warwand,12690,Daund
+957,Wasunde,1727,Daund
+958,Watluj,1926,Daund
+959,Yawat,13983,Daund
+960,Yawat Station,4055,Daund
+961,Adavi,470,Mawal
+962,Adhale bk,1574,Mawal
+963,Adhale kh.,1773,Mawal
+964,Adhe kh.,943,Mawal
+965,Ahirvade,991,Mawal
+966,Ajivali,632,Mawal
+967,Akurdi,184,Mawal
+968,Ambale,1550,Mawal
+969,Ambegaon,365,Mawal
+970,Ambi,2328,Mawal
+971,Apati,359,Mawal
+972,Atvan,143,Mawal
+973,Aundhe kh.,1341,Mawal
+974,Aundholi,606,Mawal
+975,Badhalawadi,1202,Mawal
+976,Baur,1207,Mawal
+977,Bebad Ohol,2928,Mawal
+978,Bedse,790,Mawal
+979,Belaj,993,Mawal
+980,Bhadawali,427,Mawal
+981,Bhaje,1835,Mawal
+982,Bhajgaon,234,Mawal
+983,Bhoyare,1209,Mawal
+984,Boraj,565,Mawal
+985,Borivali,237,Mawal
+986,Brahman Wadi,1549,Mawal
+987,Brahmanoli,618,Mawal
+988,Brahmanwadi,834,Mawal
+989,Brahmanwadi,973,Mawal
+990,Budhavadi,457,Mawal
+991,Chandkhed,3867,Mawal
+992,Chavsar,785,Mawal
+993,Chikhalse,1524,Mawal
+994,Dahivali,950,Mawal
+995,Dahuli,296,Mawal
+996,Darumbare,1736,Mawal
+997,Devale,1358,Mawal
+998,Devghar,1161,Mawal
+999,Dhalewadi,205,Mawal
+1000,Dhamane,1982,Mawal
+1001,Dhangavhan,393,Mawal
+1002,Divad,1626,Mawal
+1003,Done,1096,Mawal
+1004,Dongargaon,2331,Mawal
+1005,Dudhivare,370,Mawal
+1006,Gahunje,4046,Mawal
+1007,Gevhande Apati,252,Mawal
+1008,Gevhande Khadak,279,Mawal
+1009,Ghonshet,1328,Mawal
+1010,Godumbare,1069,Mawal
+1011,Govitri,882,Mawal
+1012,Induri,10448,Mawal
+1013,Inglun,506,Mawal
+1014,Jadhavwadi,632,Mawal
+1015,Jambavade,784,Mawal
+1016,Jambhavali,283,Mawal
+1017,Jambhul,1794,Mawal
+1018,Jovan,577,Mawal
+1019,Kacharewadi,412,Mawal
+1020,Kadadhe,1500,Mawal
+1021,Kadav,81,Mawal
+1022,Kale,2653,Mawal
+1023,Kalhat,1009,Mawal
+1024,Kambare Andar Mawal,236,Mawal
+1025,Kambare N.m.,1314,Mawal
+1026,Kamshet,828,Mawal
+1027,Kanhe,4707,Mawal
+1028,Karandoli,552,Mawal
+1029,Karanjgaon,900,Mawal
+1030,Karla,2748,Mawal
+1031,Karunj,1722,Mawal
+1032,Kashal,978,Mawal
+1033,Katavi,546,Mawal
+1034,Keware,47,Mawal
+1035,Khand,1129,Mawal
+1036,Khandashi,614,Mawal
+1037,Kivale,788,Mawal
+1038,Kolechafesar,426,Mawal
+1039,Kondivade A.m.,951,Mawal
+1040,Kondivade N.m,785,Mawal
+1041,Kothurne,1343,Mawal
+1042,Kune Ansute,790,Mawal
+1043,Kune N.m.,1954,Mawal
+1044,Kurvande,3637,Mawal
+1045,Kusavali,711,Mawal
+1046,Kusgaon Kh.,1112,Mawal
+1047,Kusgaon P.m.,1344,Mawal
+1048,Kusur,599,Mawal
+1049,Lohagad,475,Mawal
+1050,Mahagaon,872,Mawal
+1051,Majgaon,16,Mawal
+1052,Malavandi Thule,930,Mawal
+1053,Malawali N.m.,1439,Mawal
+1054,Malawali P.m.,862,Mawal
+1055,Malegaon Bk.,259,Mawal
+1056,Malegaon Kh.,1017,Mawal
+1057,Malewadi,267,Mawal
+1058,Mangarul,825,Mawal
+1059,Mau,1233,Mawal
+1060,Mendhewadi,861,Mawal
+1061,Mohitewadi,778,Mawal
+1062,Moramarwadi,558,Mawal
+1063,Morave,684,Mawal
+1064,Mundhavare,517,Mawal
+1065,Nagathali,594,Mawal
+1066,Nane,2551,Mawal
+1067,Nanoli N.m.,454,Mawal
+1068,Nanoli Tarf Chakan,983,Mawal
+1069,Nayagaon,1782,Mawal
+1070,Nesave,418,Mawal
+1071,Nigade,1610,Mawal
+1072,Ovale,1403,Mawal
+1073,Ozarde,981,Mawal
+1074,Pachane,1657,Mawal
+1075,Pale Nane Mawal,442,Mawal
+1076,Pangaloli,777,Mawal
+1077,Pansoli,36,Mawal
+1078,Parandvadi,2317,Mawal
+1079,Paravadi,379,Mawal
+1080,Patan,1727,Mawal
+1081,Pathargaon,537,Mawal
+1082,Pawalewadi,346,Mawal
+1083,Phalane,688,Mawal
+1084,Pimpal Khunte,715,Mawal
+1085,Pimpaloli,1063,Mawal
+1086,Pimpari,716,Mawal
+1087,Prabhachiwadi,447,Mawal
+1088,Pusane,1255,Mawal
+1089,Rajpuri,837,Mawal
+1090,Rakaswadi,20,Mawal
+1091,Sadapur,682,Mawal
+1092,Sadavali,590,Mawal
+1093,Sai,832,Mawal
+1094,Salumbare,1397,Mawal
+1095,Sangavade,1411,Mawal
+1096,Sangavi,625,Mawal
+1097,Sangise,694,Mawal
+1098,Sate,1772,Mawal
+1099,Sawale,1002,Mawal
+1100,Sawantwadi,887,Mawal
+1101,Shilatane,1880,Mawal
+1102,Shilimb,1122,Mawal
+1103,Shindgaon,160,Mawal
+1104,Shirdhe,394,Mawal
+1105,Shire,346,Mawal
+1106,Shirgaon,1565,Mawal
+1107,Shivali,1484,Mawal
+1108,Shivane,2067,Mawal
+1109,Somatane,5300,Mawal
+1110,Somavadi,200,Mawal
+1111,Sudhavadi,1026,Mawal
+1112,Sudumbare,3288,Mawal
+1113,Taje,986,Mawal
+1114,Takave Bk.,4143,Mawal
+1115,Takave Kh.,1663,Mawal
+1116,Talegaon Dabhade,7373,Mawal
+1117,Thakursai,335,Mawal
+1118,Thoran,315,Mawal
+1119,Thugaon,982,Mawal
+1120,Tikona,978,Mawal
+1121,Tung,958,Mawal
+1122,Udhewadi,287,Mawal
+1123,Ukasan,915,Mawal
+1124,Umbare Navalakh,3064,Mawal
+1125,Urse,3635,Mawal
+1126,Vadavali,345,Mawal
+1127,Vadeshwar,2231,Mawal
+1128,Vadivale,576,Mawal
+1129,Vagheshwar,284,Mawal
+1130,Valakh,462,Mawal
+1131,Valavanti,250,Mawal
+1132,Varale,7202,Mawal
+1133,Varsoli,1533,Mawal
+1134,Varu,971,Mawal
+1135,Vaund,225,Mawal
+1136,Vehergaon,1551,Mawal
+1137,Velhavali,148,Mawal
+1138,Wahangaon,391,Mawal
+1139,Waksai,2511,Mawal
+1140,Yelase,1248,Mawal
+1141,Yelghol,877,Mawal
+1142,Adivare,429,Ambegaon
+1143,Aghane,144,Ambegaon
+1144,Ahupe,1107,Ambegaon
+1145,Amade,242,Ambegaon
+1146,Ambedara,611,Ambegaon
+1147,Ambegaon,65,Ambegaon
+1148,Amondi,2051,Ambegaon
+1149,Apati,164,Ambegaon
+1150,Asane,1068,Ambegaon
+1151,Awasari Bk.,6267,Ambegaon
+1152,Awasari Kh,4441,Ambegaon
+1153,Bhagadi,640,Ambegaon
+1154,Bharadi,1841,Ambegaon
+1155,Bhawadi,1308,Ambegaon
+1156,Bhorwadi,1052,Ambegaon
+1157,Borghar,2102,Ambegaon
+1158,Chandoli Bk.,3859,Ambegaon
+1159,Chandoli Kh.,1843,Ambegaon
+1160,Chaptewadi kanas,453,Ambegaon
+1161,Chas,2345,Ambegaon
+1162,Chikhali,776,Ambegaon
+1163,Chinchodi,510,Ambegaon
+1164,Chincholi,1311,Ambegaon
+1165,Devgaon,832,Ambegaon
+1166,Dhakale,636,Ambegaon
+1167,Dhamani,2814,Ambegaon
+1168,Dhondmal Shindewadi,1152,Ambegaon
+1169,Digad,112,Ambegaon
+1170,Dimbhe Bk.,748,Ambegaon
+1171,Dimbhe Kh.,758,Ambegaon
+1172,Don,439,Ambegaon
+1173,Eklahare,2054,Ambegaon
+1174,Falakewadi,355,Ambegaon
+1175,Gadewadi,687,Ambegaon
+1176,Gangapur Bk.,2033,Ambegaon
+1177,Gangapur Kh.,1566,Ambegaon
+1178,Gavdewadi,2572,Ambegaon
+1179,Gawarwadi,287,Ambegaon
+1180,Ghodegaon,8591,Ambegaon
+1181,Girawali,2179,Ambegaon
+1182,Gohe Bk.,3010,Ambegaon
+1183,Gohe Kh.,1060,Ambegaon
+1184,Jadhavwadi,1057,Ambegaon
+1185,Jambhori,1228,Ambegaon
+1186,Jarkarwadi,3258,Ambegaon
+1187,Jawale,1530,Ambegaon
+1188,Kadewadi,670,Ambegaon
+1189,Kalamb,5861,Ambegaon
+1190,Kalambai,24,Ambegaon
+1191,Kalewadi Darekarwadi,2007,Ambegaon
+1192,Kanase,1164,Ambegaon
+1193,Karegaon,1454,Ambegaon
+1194,Kathapur Bk.,2075,Ambegaon
+1195,Khadakamala,987,Ambegaon
+1196,Khadaki,3065,Ambegaon
+1197,Khadakwadi,1910,Ambegaon
+1198,Koldara Gonawadi,965,Ambegaon
+1199,Kolharwadi,735,Ambegaon
+1200,Koltavade,319,Ambegaon
+1201,Kolwadi Kotamdara,1749,Ambegaon
+1202,Kondhare,258,Ambegaon
+1203,Kondhaval,836,Ambegaon
+1204,Kurwandi,2435,Ambegaon
+1205,Kushire Bk.,192,Ambegaon
+1206,Kushire Kh.,340,Ambegaon
+1207,Lakhangaon,2024,Ambegaon
+1208,Lauki,924,Ambegaon
+1209,Loni,2599,Ambegaon
+1210,Magholi,148,Ambegaon
+1211,Mahalunge Padawal,3483,Ambegaon
+1212,Mahalunge Tarf Ambegaon,89,Ambegaon
+1213,Mahalunge Tarf Ghoda,254,Ambegaon
+1214,Malawadi,1373,Ambegaon
+1215,Malin,704,Ambegaon
+1216,Mapoli,238,Ambegaon
+1217,Mengadewadi,1764,Ambegaon
+1218,Menubarwadi,230,Ambegaon
+1219,Mondalewadi,831,Ambegaon
+1220,Mordewadi,2965,Ambegaon
+1221,Nagapur,1887,Ambegaon
+1222,Nanavade,555,Ambegaon
+1223,Nandur,1127,Ambegaon
+1224,Nandurkichi Wadi,640,Ambegaon
+1225,Narodi,3376,Ambegaon
+1226,Nhaved,346,Ambegaon
+1227,Nigdale,790,Ambegaon
+1228,Nighutwadi,4709,Ambegaon
+1229,Nirgoodsar,4999,Ambegaon
+1230,Pahaddara,795,Ambegaon
+1231,Panchale Bk.,246,Ambegaon
+1232,Panchale Kh.,151,Ambegaon
+1233,Pargaon Tarf Awasari Bk.,6487,Ambegaon
+1234,Pargaon Tarf Khed,3504,Ambegaon
+1235,Patan,212,Ambegaon
+1236,Peth,5415,Ambegaon
+1237,Phaladewadi Ugalewadi,1261,Ambegaon
+1238,Phalode,464,Ambegaon
+1239,Phulvade,1859,Ambegaon
+1240,Pimpalgaon Tarf Ghoda,1237,Ambegaon
+1241,Pimpalgaon Tarf Mahalunge,4924,Ambegaon
+1242,Pimpargane,427,Ambegaon
+1243,Pimpari,399,Ambegaon
+1244,Pinglewadi Landewadi,1036,Ambegaon
+1245,Pokhari,1480,Ambegaon
+1246,Pokharkarwadi,728,Ambegaon
+1247,Pondewadi,1498,Ambegaon
+1248,Rajewadi,852,Ambegaon
+1249,Rajpur,642,Ambegaon
+1250,Ramwadi,440,Ambegaon
+1251,Ranjani,3800,Ambegaon
+1252,Ranmala,1092,Ambegaon
+1253,Sakeri,274,Ambegaon
+1254,Sakore,1550,Ambegaon
+1255,Sal,762,Ambegaon
+1256,Savarli,133,Ambegaon
+1257,Shewalwadi,1572,Ambegaon
+1258,Shewalwadi landewadi,4083,Ambegaon
+1259,Shindemala,1296,Ambegaon
+1260,Shingave,4083,Ambegaon
+1261,Shinoli,3802,Ambegaon
+1262,Shirdale,292,Ambegaon
+1263,Shriramnagar,380,Ambegaon
+1264,Sultanpur,357,Ambegaon
+1265,Supedhar,687,Ambegaon
+1266,Takewadi,1024,Ambegaon
+1267,Tale Ghar,1073,Ambegaon
+1268,Talekar Wadi,522,Ambegaon
+1269,Tamblemala,1145,Ambegaon
+1270,Tavharewadi,1032,Ambegaon
+1271,Terungan,427,Ambegaon
+1272,Thakar Wadi,2235,Ambegaon
+1273,Thakarwadi,675,Ambegaon
+1274,Thorandale,1813,Ambegaon
+1275,Thugaon,1119,Ambegaon
+1276,Tirpad,462,Ambegaon
+1277,Vachalmala,974,Ambegaon
+1278,Vachape,141,Ambegaon
+1279,Vadgaon Kashimbeg,2617,Ambegaon
+1280,Vadgaon Pir,1381,Ambegaon
+1281,Valati,3585,Ambegaon
+1282,Varasawane,140,Ambegaon
+1283,Vitthalwadi,797,Ambegaon
+1284,Walunjwadi,1026,Ambegaon
+1285,Adachiwadi,1574,Purandhar
+1286,Ambale,2276,Purandhar
+1287,Ambodi,650,Purandhar
+1288,Askarwadi,457,Purandhar
+1289,Bandhalwadi,406,Purandhar
+1290,Belsar,3741,Purandhar
+1291,Bhairavwadi,624,Purandhar
+1292,Bhivadi,3050,Purandhar
+1293,Bhivari,3314,Purandhar
+1294,Bhosalewadi,1351,Purandhar
+1295,Bopgaon,2936,Purandhar
+1296,Borhalewadi,674,Purandhar
+1297,Chambali,3449,Purandhar
+1298,Chivhewadi,738,Purandhar
+1299,Daundaj,2378,Purandhar
+1300,Dawanewadi,372,Purandhar
+1301,Devadi,1201,Purandhar
+1302,Dhalewadi,1425,Purandhar
+1303,Dhanakwadi,521,Purandhar
+1304,Dive,3484,Purandhar
+1305,Ekhatpur,679,Purandhar
+1306,Garade,4381,Purandhar
+1307,Gherapurandhar,706,Purandhar
+1308,Gulunche,2754,Purandhar
+1309,Gurholi,1941,Purandhar
+1310,Hargude,1162,Purandhar
+1311,Harni,1566,Purandhar
+1312,Hivare,2263,Purandhar
+1313,Jadhavwadi,609,Purandhar
+1314,Jawalarjun,2347,Purandhar
+1315,Jejuri Rural,2720,Purandhar
+1316,Jeur,2339,Purandhar
+1317,Kaldari,1363,Purandhar
+1318,Kalewadi,1404,Purandhar
+1319,Karnalwadi,1382,Purandhar
+1320,Ketkawale,1250,Purandhar
+1321,Khaigarwadi,358,Purandhar
+1322,Khalad,3104,Purandhar
+1323,Khanvadi,941,Purandhar
+1324,Kodit Bk.,2907,Purandhar
+1325,Kodit Kh.,984,Purandhar
+1326,Kolvihire,3784,Purandhar
+1327,Kothale,1861,Purandhar
+1328,Kumbharvalan,1271,Purandhar
+1329,Kumbhoshi,458,Purandhar
+1330,Laptalewadi,692,Purandhar
+1331,Mahur,2729,Purandhar
+1332,Malawadi,3184,Purandhar
+1333,Malshiras,3571,Purandhar
+1334,Mandaki,3678,Purandhar
+1335,Mandhar,1631,Purandhar
+1336,Mawadi Supe,978,Purandhar
+1337,Mawadikade Pathar,2281,Purandhar
+1338,Misalawadi,609,Purandhar
+1339,Munjvadi,571,Purandhar
+1340,Nawalewadi,621,Purandhar
+1341,Nawali,1065,Purandhar
+1342,Naygaon,2217,Purandhar
+1343,Nazare Supe,1512,Purandhar
+1344,Nazarekade Pathar,2277,Purandhar
+1345,Nilanj,489,Purandhar
+1346,Pandeshwar,1900,Purandhar
+1347,Pangare,1472,Purandhar
+1348,Panvadi,560,Purandhar
+1349,Pargaon,2891,Purandhar
+1350,Parinche,3093,Purandhar
+1351,Patharwadi,547,Purandhar
+1352,Pawarwadi,1006,Purandhar
+1353,Pimpale,1635,Purandhar
+1354,Pimpre Kh.,3020,Purandhar
+1355,Pimpri,1709,Purandhar
+1356,Pingori,1112,Purandhar
+1357,Pisarve,3175,Purandhar
+1358,Pise,631,Purandhar
+1359,Pisurti,1368,Purandhar
+1360,Pokhar,254,Purandhar
+1361,Pondhe,597,Purandhar
+1362,Pur,1418,Purandhar
+1363,Rajewadi,1417,Purandhar
+1364,Rajuri,2472,Purandhar
+1365,Rakh,2576,Purandhar
+1366,Ranamala,725,Purandhar
+1367,Rise,915,Purandhar
+1368,Sakurde,2143,Purandhar
+1369,Samagirwasti,444,Purandhar
+1370,Satalwadi,1898,Purandhar
+1371,Shindewadi,265,Purandhar
+1372,Shivari,2586,Purandhar
+1373,Singapur,1177,Purandhar
+1374,Somurdi,930,Purandhar
+1375,Sonori,2409,Purandhar
+1376,Sukalwadi,1635,Purandhar
+1377,Supe Kh.,2124,Purandhar
+1378,Takrarwadi,471,Purandhar
+1379,Tekavadi,1613,Purandhar
+1380,Thapewadi,626,Purandhar
+1381,Thopatewadi,872,Purandhar
+1382,Tondal,1285,Purandhar
+1383,Udachiwadi,843,Purandhar
+1384,Vanpuri,1079,Purandhar
+1385,Veer,2375,Purandhar
+1386,Wagdarwadi,1542,Purandhar
+1387,Waghapur,2177,Purandhar
+1388,Walhe,4747,Purandhar
+1389,Walunj,1167,Purandhar
+1390,Warvadi,434,Purandhar
+1391,Zendewadi,1500,Purandhar
+1392,Abhepuri,134,Bhor
+1393,Alande,915,Bhor
+1394,Ambade,1484,Bhor
+1395,Ambavade,1690,Bhor
+1396,Ambeghar,673,Bhor
+1397,Angasule,960,Bhor
+1398,Apati,1492,Bhor
+1399,Ashimpi,114,Bhor
+1400,Bajarwadi,1375,Bhor
+1401,Balawadi,890,Bhor
+1402,Bare Bk.,814,Bhor
+1403,Bare Kh.,727,Bhor
+1404,Basarapur,406,Bhor
+1405,Bhabavadi,513,Bhor
+1406,Bhairavnathnagar,723,Bhor
+1407,Bhambatmal,163,Bhor
+1408,Bhambavade,701,Bhor
+1409,Bhandravali,60,Bhor
+1410,Bhanusdara,346,Bhor
+1411,Bhavekhal,509,Bhor
+1412,Bhilarewadi,547,Bhor
+1413,Bholavade,3867,Bhor
+1414,Bhongvali,2539,Bhor
+1415,Bhutonde,272,Bhor
+1416,Bope,205,Bhor
+1417,Brahmanghar,497,Bhor
+1418,Brahmanghar,380,Bhor
+1419,Chandavane,264,Bhor
+1420,Chikhalavade,530,Bhor
+1421,Chikhalavade Kh.,403,Bhor
+1422,Chikhalgaon,1779,Bhor
+1423,Dapakeghar,728,Bhor
+1424,Degaon,1035,Bhor
+1425,Dehen,266,Bhor
+1426,Dere,218,Bhor
+1427,Devghar,239,Bhor
+1428,Dhangawadi,1413,Bhor
+1429,Dhanivali,361,Bhor
+1430,Dhavadi,691,Bhor
+1431,Didghar,228,Bhor
+1432,Divale,1269,Bhor
+1433,Durgadi,402,Bhor
+1434,Gavadi,768,Bhor
+1435,Gokavadi,635,Bhor
+1436,Gorad Mhashivali,804,Bhor
+1437,Gudhe,372,Bhor
+1438,Guhini,404,Bhor
+1439,Gunand,570,Bhor
+1440,Harishchandri,904,Bhor
+1441,Harnas,769,Bhor
+1442,Hatave Bk.,1400,Bhor
+1443,Hatave Kh.,805,Bhor
+1444,Hatnoshi,807,Bhor
+1445,Hirdoshi,747,Bhor
+1446,Ingavali,1026,Bhor
+1447,Jambhali,1120,Bhor
+1448,Jayatpad,583,Bhor
+1449,Jogawadi,402,Bhor
+1450,Kambare,1317,Bhor
+1451,Kambare Bk.,265,Bhor
+1452,Kambare Kh.,249,Bhor
+1453,Kamthadi,2452,Bhor
+1454,Kanjale,1185,Bhor
+1455,Kapurhop,1533,Bhor
+1456,Karandi,1093,Bhor
+1457,Karandi Bk.,827,Bhor
+1458,Karandi Kh.,575,Bhor
+1459,Karanje,822,Bhor
+1460,Karanjgaon,318,Bhor
+1461,Kari,1822,Bhor
+1462,Karnawad,791,Bhor
+1463,Karnvadi,253,Bhor
+1464,Karungan,127,Bhor
+1465,Kasurdi,1512,Bhor
+1466,Kasurdi,852,Bhor
+1467,Kelawade,2888,Bhor
+1468,Kenjal,1882,Bhor
+1469,Ketkavane,206,Bhor
+1470,Khadki,429,Bhor
+1471,Khanapur,2047,Bhor
+1472,Khopi,1351,Bhor
+1473,Khulshi,335,Bhor
+1474,Kikavi,1859,Bhor
+1475,Kiwat,999,Bhor
+1476,Kolavadi,332,Bhor
+1477,Kondgaon,338,Bhor
+1478,Kondhari,524,Bhor
+1479,Korle,1070,Bhor
+1480,Kudali Bk.,317,Bhor
+1481,Kudali Kh.,274,Bhor
+1482,Kudpanewadi,674,Bhor
+1483,Kumbale,283,Bhor
+1484,Kund,180,Bhor
+1485,Kurungvadi,1414,Bhor
+1486,Kurunji,564,Bhor
+1487,Kusagaon,1780,Bhor
+1488,Lavheri,347,Bhor
+1489,Mahude Bk.,1478,Bhor
+1490,Mahude Kh.,936,Bhor
+1491,Majgaon,656,Bhor
+1492,Male,1034,Bhor
+1493,Malegaon,936,Bhor
+1494,Mazari,191,Bhor
+1495,Mhakoshi,497,Bhor
+1496,Mhalavadi,776,Bhor
+1497,Mhasar Bk.,587,Bhor
+1498,Mhasar Kh.,524,Bhor
+1499,Mohari Bk.,1530,Bhor
+1500,Mohari Kh.,684,Bhor
+1501,Morwadi,1037,Bhor
+1502,Nanavale,82,Bhor
+1503,Nand,786,Bhor
+1504,Nandagaon,1259,Bhor
+1505,Nandghur,354,Bhor
+1506,Narhe,1354,Bhor
+1507,Nasrapur,3812,Bhor
+1508,Natambi,829,Bhor
+1509,Naygaon,402,Bhor
+1510,Nazare,1255,Bhor
+1511,Nere,1251,Bhor
+1512,Nhavi,2090,Bhor
+1513,Nidhan,273,Bhor
+1514,Nigade,1470,Bhor
+1515,Nigudaghar,636,Bhor
+1516,Nilakanth,321,Bhor
+1517,Nivangan,370,Bhor
+1518,Pale,659,Bhor
+1519,Palsoshi,760,Bhor
+1520,Pande,937,Bhor
+1521,Pangari,420,Bhor
+1522,Panjalwadi,854,Bhor
+1523,Panvhal,597,Bhor
+1524,Parwadi,1130,Bhor
+1525,Pasure,790,Bhor
+1526,Pavhar Bk.,267,Bhor
+1527,Pavhar Kh.,25,Bhor
+1528,Pisavare,1397,Bhor
+1529,Pombardi,730,Bhor
+1530,Rajaghar,323,Bhor
+1531,Rajapur,897,Bhor
+1532,Rajivadi,101,Bhor
+1533,Ranje,1386,Bhor
+1534,Ravadi,556,Bhor
+1535,Rayari,1140,Bhor
+1536,Salav,357,Bhor
+1537,Salavade,750,Bhor
+1538,Salungan,203,Bhor
+1539,Sangamner,1959,Bhor
+1540,Sangvi,321,Bhor
+1541,Sangvi,901,Bhor
+1542,Sangvi Bk.,432,Bhor
+1543,Sangvi Kh.,456,Bhor
+1544,Sangvi Tarf Bhor,290,Bhor
+1545,Sarole,2470,Bhor
+1546,Sasewadi,1198,Bhor
+1547,Savardare,725,Bhor
+1548,Shilimb,369,Bhor
+1549,Shind,1687,Bhor
+1550,Shindewadi,2054,Bhor
+1551,Shirgaon,322,Bhor
+1552,Shirvali,408,Bhor
+1553,Shirvali Tarf Bhor,500,Bhor
+1554,Shivare,2412,Bhor
+1555,Shivnagari,705,Bhor
+1556,Sonavadi,391,Bhor
+1557,Tale Mhashivali,438,Bhor
+1558,Taljainagar,571,Bhor
+1559,Tambhad,1493,Bhor
+1560,Taprewadi,702,Bhor
+1561,Telavadi,376,Bhor
+1562,Titeghar,1368,Bhor
+1563,Umbarde,133,Bhor
+1564,Umbare,1176,Bhor
+1565,Utroli,3175,Bhor
+1566,Vadgaon Dal,1573,Bhor
+1567,Vadhane,439,Bhor
+1568,Vadtumbi,858,Bhor
+1569,Vakambe,313,Bhor
+1570,Varavand,174,Bhor
+1571,Varodi Bk.,428,Bhor
+1572,Varodi Daymukh,432,Bhor
+1573,Varodi Kh.,536,Bhor
+1574,Varve Bk.,926,Bhor
+1575,Varve Kh.,2230,Bhor
+1576,Vathar,924,Bhor
+1577,Vatharhinge,719,Bhor
+1578,Vaveghar,73,Bhor
+1579,Velu,4256,Bhor
+1580,Velvand,410,Bhor
+1581,Venavadi,1373,Bhor
+1582,Venupuri,195,Bhor
+1583,Virwadi,347,Bhor
+1584,Wagajwadi,840,Bhor
+1585,Yevali,872,Bhor
+1586,Adgaon,174,Mulshi
+1587,Admal,89,Mulshi
+1588,Akole,544,Mulshi
+1589,Amarale Wadi,312,Mulshi
+1590,Ambarwet,2472,Mulshi
+1591,Ambavane,875,Mulshi
+1592,Ambegaon,820,Mulshi
+1593,Andeshe,967,Mulshi
+1594,Andgaon,970,Mulshi
+1595,Andhale,337,Mulshi
+1596,Asade,367,Mulshi
+1597,Barpe Bk.,374,Mulshi
+1598,Bavadhan BK,10438,Mulshi
+1599,Belawade,706,Mulshi
+1600,Bembatmal,28,Mulshi
+1601,Bhadas Bk.,521,Mulshi
+1602,Bhalgudi,912,Mulshi
+1603,Bhambarde,458,Mulshi
+1604,Bhare,1479,Mulshi
+1605,Bharekarwadi,213,Mulshi
+1606,Bhegadewadi,1330,Mulshi
+1607,Bhode,513,Mulshi
+1608,Bhoini,279,Mulshi
+1609,Bhoirwadi,700,Mulshi
+1610,Bhugaon,5949,Mulshi
+1611,Bhukum,2859,Mulshi
+1612,Botarwadi,798,Mulshi
+1613,Chale,828,Mulshi
+1614,Chande,1273,Mulshi
+1615,Chandivali,192,Mulshi
+1616,Chikhalgaon,652,Mulshi
+1617,Chikhali Bk.,19,Mulshi
+1618,Chinchwad,323,Mulshi
+1619,Dakhane,771,Mulshi
+1620,Darawali,1489,Mulshi
+1621,Dasave,505,Mulshi
+1622,Dattawadi,474,Mulshi
+1623,Dattwadi,1420,Mulshi
+1624,Davaje,319,Mulshi
+1625,Devghar,739,Mulshi
+1626,Dhadawali,34,Mulshi
+1627,Dhamanohol,321,Mulshi
+1628,Disali,278,Mulshi
+1629,Dongargaon,860,Mulshi
+1630,Ekole,63,Mulshi
+1631,Gadale,196,Mulshi
+1632,Gavadewadi,185,Mulshi
+1633,Ghotavade,2280,Mulshi
+1634,Ghutake,167,Mulshi
+1635,Godambewadi,987,Mulshi
+1636,Hadashi,936,Mulshi
+1637,Hotale,562,Mulshi
+1638,Hulavalewadi,442,Mulshi
+1639,Jambe,1895,Mulshi
+1640,Jamgaon,503,Mulshi
+1641,Jatede,253,Mulshi
+1642,Jawal,802,Mulshi
+1643,Kalamshet,305,Mulshi
+1644,Karmoli,884,Mulshi
+1645,Kasar Amboli,5397,Mulshi
+1646,Kasarsai,3381,Mulshi
+1647,Kashig,824,Mulshi
+1648,Katar Khadak,887,Mulshi
+1649,Katavadi,182,Mulshi
+1650,Kemasewadi,376,Mulshi
+1651,Khamboli,1070,Mulshi
+1652,Kharavade,575,Mulshi
+1653,Khechare,835,Mulshi
+1654,Khubawali,413,Mulshi
+1655,Kolavade,963,Mulshi
+1656,Kolawali,166,Mulshi
+1657,Koloshi,55,Mulshi
+1658,Kolwan,1247,Mulshi
+1659,Kondhawale,1084,Mulshi
+1660,Kondhur,1054,Mulshi
+1661,Kule,1238,Mulshi
+1662,Kumbhori,471,Mulshi
+1663,Lavale,6732,Mulshi
+1664,Lavharde,519,Mulshi
+1665,Maded,795,Mulshi
+1666,Mahalunge,6471,Mulshi
+1667,Majgaon,156,Mulshi
+1668,Male,1038,Mulshi
+1669,Malegaon,457,Mulshi
+1670,Man,7527,Mulshi
+1671,Maranewadi,643,Mulshi
+1672,Marunji,4853,Mulshi
+1673,Materewadi,574,Mulshi
+1674,Morewadi,193,Mulshi
+1675,Mose Kh.,74,Mulshi
+1676,Mugaon,321,Mulshi
+1677,Mugavade,649,Mulshi
+1678,Mukaiwadi,989,Mulshi
+1679,Mulkhed,1159,Mulshi
+1680,Mulshi Kh.,788,Mulshi
+1681,Muthe,676,Mulshi
+1682,Nande,1622,Mulshi
+1683,Nandgaon,545,Mulshi
+1684,Nandivali,248,Mulshi
+1685,Nanegaon,553,Mulshi
+1686,Nere,1587,Mulshi
+1687,Nive,772,Mulshi
+1688,Padalghar,7,Mulshi
+1689,Padalgharwadi,685,Mulshi
+1690,Palase,69,Mulshi
+1691,Patharshet,77,Mulshi
+1692,Paud,3730,Mulshi
+1693,Peth Shahapur,346,Mulshi
+1694,Pimpaloli,908,Mulshi
+1695,Pimpri,826,Mulshi
+1696,Pomgaon,786,Mulshi
+1697,Ravade,222,Mulshi
+1698,Rihe,2124,Mulshi
+1699,Saiv Kh,160,Mulshi
+1700,Sakhari,14,Mulshi
+1701,Saltar,189,Mulshi
+1702,Sambhave,428,Mulshi
+1703,Satesai,781,Mulshi
+1704,Savargaon,448,Mulshi
+1705,Share,811,Mulshi
+1706,Shedani,297,Mulshi
+1707,Shileshwar,219,Mulshi
+1708,Shindewadi,321,Mulshi
+1709,Shirvali,176,Mulshi
+1710,Sus,4862,Mulshi
+1711,Tail Baila,334,Mulshi
+1712,Tamhini Bk,808,Mulshi
+1713,Tata Talav,175,Mulshi
+1714,Tav,176,Mulshi
+1715,Temghar,278,Mulshi
+1716,Uravade,3318,Mulshi
+1717,Vadgaon,682,Mulshi
+1718,Valane,632,Mulshi
+1719,Vandre,781,Mulshi
+1720,Vede,153,Mulshi
+1721,Vegre,194,Mulshi
+1722,Visakhar,171,Mulshi
+1723,Vitthalwadi,475,Mulshi
+1724,Wadavali,123,Mulshi
+1725,Wajale,259,Mulshi
+1726,Walen,784,Mulshi
+1727,Warak,429,Mulshi
+1728,Watunde,515,Mulshi
+1729,Adavali,705,Velhe
+1730,Ambavane,954,Velhe
+1731,Ambed,496,Velhe
+1732,Ambegaon Bk,175,Velhe
+1733,Ambegaon Kh.,129,Velhe
+1734,Antroli,855,Velhe
+1735,Asani Damgunda,476,Velhe
+1736,Asani Manjai,357,Velhe
+1737,Askavadi,605,Velhe
+1738,Balvadi,111,Velhe
+1739,Barshicha Mal,153,Velhe
+1740,Bhaginghar,432,Velhe
+1741,Bhalvadi,343,Velhe
+1742,Bhatti Wagdra,302,Velhe
+1743,Bhordi,211,Velhe
+1744,Boravale,544,Velhe
+1745,Brahmanghar,126,Velhe
+1746,Chandar,243,Velhe
+1747,Charhat Wadi,214,Velhe
+1748,Chitmodi,831,Velhe
+1749,Dadvadi,171,Velhe
+1750,Dapode,1271,Velhe
+1751,Dapsare,121,Velhe
+1752,Dhanep,589,Velhe
+1753,Dhindali,14,Velhe
+1754,Ekalgaon,59,Velhe
+1755,Gevhande,350,Velhe
+1756,Ghavar,396,Velhe
+1757,Ghisar,491,Velhe
+1758,Ghodkhal,16,Velhe
+1759,Ghodshet,9,Velhe
+1760,Ghol,99,Velhe
+1761,Givashi,107,Velhe
+1762,Gondekhal,73,Velhe
+1763,Gugulshi,61,Velhe
+1764,Gunjavane,703,Velhe
+1765,Harpud,152,Velhe
+1766,Hirpodi,434,Velhe
+1767,Jadhavwadi,128,Velhe
+1768,Kadhve,991,Velhe
+1769,Kambegi,55,Velhe
+1770,Kanand,390,Velhe
+1771,Karan Jawane,978,Velhe
+1772,Karnavadi,250,Velhe
+1773,Kasedi,139,Velhe
+1774,Katavadi,542,Velhe
+1775,Kelad,562,Velhe
+1776,Ketkavane,222,Velhe
+1777,Khambavadi,713,Velhe
+1778,Khamgaon,450,Velhe
+1779,Khanu,104,Velhe
+1780,Khariv,292,Velhe
+1781,Khodad,285,Velhe
+1782,Khopde Wadi,194,Velhe
+1783,Kodavadi,422,Velhe
+1784,Kolambi,433,Velhe
+1785,Kolavadi,977,Velhe
+1786,Kondgaon,463,Velhe
+1787,Kondhavale Bk,330,Velhe
+1788,Kondhavale Kh.,282,Velhe
+1789,Kondhavali,375,Velhe
+1790,Koshimghar,90,Velhe
+1791,Kuran Bk,742,Velhe
+1792,Kuran Kh,213,Velhe
+1793,Kuravati,38,Velhe
+1794,Kurtavadi,35,Velhe
+1795,Lashirgaon,793,Velhe
+1796,Lavhi Bk,471,Velhe
+1797,Lavhi Kh,178,Velhe
+1798,Majgaon,143,Velhe
+1799,Malavali,643,Velhe
+1800,Mangaon,254,Velhe
+1801,Mangdari,622,Velhe
+1802,Margasani,800,Velhe
+1803,Meravane,610,Velhe
+1804,Metpilaware,406,Velhe
+1805,Mohari,26,Velhe
+1806,Mose Bk,330,Velhe
+1807,Nigade Mose,911,Velhe
+1808,Nigde Bk.,701,Velhe
+1809,Nigde Kh,274,Velhe
+1810,Nivi,334,Velhe
+1811,Osade,847,Velhe
+1812,Pabe,1334,Velhe
+1813,Pal Bk.,658,Velhe
+1814,Pal Kh.,314,Velhe
+1815,Pangari,14,Velhe
+1816,Panshet,1570,Velhe
+1817,Pasali,199,Velhe
+1818,Phanshi,271,Velhe
+1819,Pimpri,238,Velhe
+1820,Pishawi,52,Velhe
+1821,Pole,197,Velhe
+1822,Ranjane,1049,Velhe
+1823,Ranvadi,380,Velhe
+1824,Rule,1550,Velhe
+1825,Saiv Bk.,468,Velhe
+1826,Sakhar,737,Velhe
+1827,Shenavadi,254,Velhe
+1828,Shirkoli,276,Velhe
+1829,Singapur,101,Velhe
+1830,Sonde Haroji,480,Velhe
+1831,Sonde Karla,358,Velhe
+1832,Sonde Mathana,321,Velhe
+1833,Sonde Sarfal,552,Velhe
+1834,Surawad,459,Velhe
+1835,Tekpole,229,Velhe
+1836,Thangaon,38,Velhe
+1837,Vadgaon,451,Velhe
+1838,Vadghar,236,Velhe
+1839,Vajeghar Bk.,184,Velhe
+1840,Vajeghar Kh,265,Velhe
+1841,Vanjale,737,Velhe
+1842,Vanjalwadi,83,Velhe
+1843,Varasgaon,298,Velhe
+1844,Varoti Bk,323,Velhe
+1845,Varoti Kh.,128,Velhe
+1846,Velhe Bk.,1480,Velhe
+1847,Velhe Bk. Ghera,940,Velhe
+1848,Velhe Kh. Ghera,498,Velhe
+1849,Vihir,293,Velhe
+1850,Vinzar,2083,Velhe
+1851,Wangani,1004,Velhe
+1852,Wanganichi Wadi,998,Velhe
+1853,Lonavala,57698,Mawal
+1854,Dehu,6133,Haveli
